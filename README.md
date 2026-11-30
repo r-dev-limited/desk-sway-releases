@@ -14,9 +14,9 @@ This initial release targets the hardware above. It has been tested with that ha
 
 ## Install
 
-1. Download and open the DMG, then drag DeskSway to Applications. The ZIP contains the same app.
-2. Open DeskSway. The app is ad hoc signed and has not been notarized by Apple. If macOS blocks the first launch, review the prompt in System Settings > Privacy & Security and use Open Anyway.
-3. Grant DeskSway Input Monitoring access in System Settings > Privacy & Security > Input Monitoring.
+1. Download the ZIP, extract it, and move DeskSway to Applications. The DMG contains the same app and an Applications shortcut.
+2. Open DeskSway. The app is signed with Developer ID by R-DEV LIMITED and notarized by Apple. The DMG container itself is unsigned.
+3. Grant DeskSway Input Monitoring access in System Settings > Privacy & Security > Input Monitoring. If you used an earlier ad hoc build, remove its DeskSway entry and add the new app.
 4. Set up a profile for each Mac with its monitor input and keyboard and mouse channels. Install the app and enter the profiles on both Macs.
 
 DeskSway reads the monitor input in the background. Readback depends on the monitor and connection. The app sends switch commands when a profile is selected.
