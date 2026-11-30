@@ -1,16 +1,25 @@
 # DeskSway
 
-DeskSway is a macOS menu bar app for switching a shared display, keyboard, and mouse between computers. Create a profile for each setup and choose it to send the corresponding monitor input and Logitech Easy-Switch channel commands.
+DeskSway is a macOS menu bar app that switches a shared display, keyboard, and mouse between computers. Create a profile for each computer and choose it to send the corresponding monitor input and Logitech Easy-Switch channel commands.
 
-The current build targets Apple silicon Macs running macOS 14 or later. It was built for an ASUS PG43UQ monitor, a Logitech ERGO K860 keyboard, and a Logitech MX Vertical mouse. The monitor and each peripheral need a working connection to the active Mac.
+[Download DeskSway](https://github.com/r-dev-limited/desk-sway-releases/releases/latest)
 
-Releases will be published on the [releases page](https://github.com/r-dev-limited/desk-sway-releases/releases).
+## Requirements
 
-## Setup
+- An Apple silicon Mac running macOS 14 or later.
+- An ASUS PG43UQ with DDC/CI enabled.
+- A Logitech ERGO K860 keyboard and MX Vertical mouse paired with each computer.
 
-Pair the keyboard and mouse with each Mac. In DeskSway, configure each profile with the monitor input and keyboard and mouse channels for its computer. Enable DDC/CI on the monitor and grant the app Input Monitoring access when macOS requests it.
+This initial release targets the hardware above. It has been tested with that hardware on one Mac. A complete round trip between Macs has not been verified.
 
-The app checks the monitor's reported input in the background. Available readback depends on the monitor and connection.
+## Install
+
+1. Download and open the DMG, then drag DeskSway to Applications. The ZIP contains the same app.
+2. Open DeskSway. The app is ad hoc signed and has not been notarized by Apple. If macOS blocks the first launch, review the prompt in System Settings > Privacy & Security and use Open Anyway.
+3. Grant DeskSway Input Monitoring access in System Settings > Privacy & Security > Input Monitoring.
+4. Set up a profile for each Mac with its monitor input and keyboard and mouse channels. Install the app and enter the profiles on both Macs.
+
+DeskSway reads the monitor input in the background. Readback depends on the monitor and connection. The app sends switch commands when a profile is selected.
 
 ## Feedback
 
