@@ -4,6 +4,12 @@ DeskSway is a macOS menu bar app that switches a shared display, keyboard, and m
 
 [Download DeskSway](https://github.com/r-dev-limited/desk-sway-releases/releases/latest)
 
+## Screenshots
+
+### Settings
+
+![DeskSway settings showing profiles and connected devices](assets/settings.jpg)
+
 ## Requirements
 
 - An Apple silicon Mac running macOS 14 or later.
